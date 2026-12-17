@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
-"POT-Creation-Date: 2026-05-11 12:18+0200\n"
+"POT-Creation-Date: 2026-12-17 13:52+0100\n"
 "PO-Revision-Date: 2025-12-12 17:08+0100\n"
 "Last-Translator: \n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.18.0\n"
+"Generated-By: Babel 2.19.0\n"
 
 #: castmail2list/forms.py:56 castmail2list/templates/login.html:3
 #: castmail2list/templates/login.html:6
@@ -196,7 +196,7 @@ msgstr "Regeneriere API-Schlüssel"
 msgid "Update Your Account"
 msgstr "Aktualisiere dein Konto"
 
-#: castmail2list/imap_worker.py:393
+#: castmail2list/imap_worker.py:394
 #, python-format
 msgid ""
 "This is a broadcast list. Only authorized senders can send messages to "
@@ -205,7 +205,7 @@ msgstr ""
 "Das ist eine Verteiler-Liste. Nur autorisierte Absender können "
 "Nachrichten an %(address)s senden."
 
-#: castmail2list/imap_worker.py:425
+#: castmail2list/imap_worker.py:426
 #, python-format
 msgid ""
 "This is a group list that only accepts messages from subscribers of "
@@ -214,7 +214,7 @@ msgstr ""
 "Das ist eine Gruppenliste, die ausschließlich Nachrichten von Abonnenten "
 "von %(address)s akzeptiert."
 
-#: castmail2list/mailer.py:583
+#: castmail2list/mailer.py:588
 #, python-format
 msgid "Message to %(recipient)s not delivered"
 msgstr "Nachricht an %(recipient)s nicht zugestellt"
@@ -224,7 +224,7 @@ msgstr "Nachricht an %(recipient)s nicht zugestellt"
 msgid "Database error: "
 msgstr "Datenbankfehler: "
 
-#: castmail2list/utils.py:616
+#: castmail2list/utils.py:667
 msgid ""
 "In Broadcast mode, it is recommended to set Allowed Senders and/or Sender"
 " Authentication Passwords!"
@@ -262,7 +262,7 @@ msgstr "Nachrichten"
 msgid "Lists"
 msgstr "Listen"
 
-#: castmail2list/templates/base.html:36 castmail2list/templates/index.html:137
+#: castmail2list/templates/base.html:36 castmail2list/templates/index.html:139
 #: castmail2list/templates/lists/deactivated.html:35
 #: castmail2list/templates/lists/index.html:44
 #: castmail2list/templates/lists/subscribers_manage.html:3
@@ -343,36 +343,36 @@ msgstr "Status"
 msgid "Incoming Emails"
 msgstr "Eingehende E-Mails"
 
-#: castmail2list/templates/index.html:16 castmail2list/templates/index.html:34
-#: castmail2list/templates/index.html:126
-#: castmail2list/templates/index.html:138
+#: castmail2list/templates/index.html:16 castmail2list/templates/index.html:35
+#: castmail2list/templates/index.html:128
+#: castmail2list/templates/index.html:140
 msgid "Total"
 msgstr "Gesamt"
 
-#: castmail2list/templates/index.html:17 castmail2list/templates/index.html:35
-#: castmail2list/templates/index.html:52 castmail2list/templates/index.html:72
-#: castmail2list/templates/index.html:92 castmail2list/templates/index.html:109
+#: castmail2list/templates/index.html:17 castmail2list/templates/index.html:36
+#: castmail2list/templates/index.html:54 castmail2list/templates/index.html:73
+#: castmail2list/templates/index.html:92 castmail2list/templates/index.html:110
 msgid "Last 7 days"
 msgstr "Letzte 7 Tage"
 
-#: castmail2list/templates/index.html:26 castmail2list/templates/index.html:44
-#: castmail2list/templates/index.html:64 castmail2list/templates/index.html:84
-#: castmail2list/templates/index.html:101
-#: castmail2list/templates/index.html:118
-#: castmail2list/templates/index.html:130
-#: castmail2list/templates/index.html:140
+#: castmail2list/templates/index.html:27 castmail2list/templates/index.html:46
+#: castmail2list/templates/index.html:65 castmail2list/templates/index.html:84
+#: castmail2list/templates/index.html:102
+#: castmail2list/templates/index.html:120
+#: castmail2list/templates/index.html:132
+#: castmail2list/templates/index.html:142
 msgid "View all"
 msgstr "Alle anschauen"
 
-#: castmail2list/templates/index.html:33
+#: castmail2list/templates/index.html:34
 msgid "Outgoing Emails"
 msgstr "Ausgehende E-Mails"
 
-#: castmail2list/templates/index.html:51
+#: castmail2list/templates/index.html:53
 msgid "Errors"
 msgstr "Fehler"
 
-#: castmail2list/templates/index.html:71
+#: castmail2list/templates/index.html:72
 msgid "Warnings"
 msgstr "Warnungen"
 
@@ -382,22 +382,22 @@ msgstr "Warnungen"
 msgid "Incoming Email Failures"
 msgstr "Eingehende E-Mail-Fehler"
 
-#: castmail2list/templates/index.html:108
+#: castmail2list/templates/index.html:109
 #: castmail2list/templates/subscribers/index.html:16
 msgid "Bounces"
 msgstr "Bounces"
 
-#: castmail2list/templates/index.html:125
+#: castmail2list/templates/index.html:127
 #: castmail2list/templates/lists/index.html:3
 #: castmail2list/templates/lists/index.html:6
 msgid "Mailing Lists"
 msgstr "Mailinglisten"
 
-#: castmail2list/templates/index.html:127
+#: castmail2list/templates/index.html:129
 msgid "Active"
 msgstr "Aktiv"
 
-#: castmail2list/templates/index.html:128
+#: castmail2list/templates/index.html:130
 #: castmail2list/templates/lists/subscribers_manage.html:50
 #: castmail2list/templates/subscribers/by_email.html:31
 #: castmail2list/templates/subscribers/index.html:26
@@ -703,7 +703,11 @@ msgstr "Fehlerhafte Empfänger"
 msgid "Raw"
 msgstr "Rohdaten"
 
-#: castmail2list/templates/messages/detail.html:97
+#: castmail2list/templates/messages/detail.html:93
+msgid "Raw content removed by cleanup"
+msgstr "Rohdaten durch Bereinigung entfernt"
+
+#: castmail2list/templates/messages/detail.html:101
 msgid "Multiple messages found with the same Message-ID:"
 msgstr "Mehrere Nachrichten mit derselben Message-ID gefunden:"
 
@@ -998,3 +1002,4 @@ msgstr "Hinweis: Dieser Abonnent ist eine Mailingliste."
 
 #~ msgid "from this list?"
 #~ msgstr "aus dieser Liste?"
+
