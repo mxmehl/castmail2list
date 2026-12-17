@@ -22,6 +22,7 @@ from werkzeug.security import generate_password_hash
 
 from . import __version__
 from .config import AppConfig
+from .db_cleanup import purge_logs, purge_raw, vacuum_db
 from .extensions import limiter
 from .imap_worker import (
     cleanup_sent_emails,
@@ -272,6 +273,26 @@ def create_app_wrapper(app_config_path: str, debug: bool, dry: bool, one_off: bo
     return create_app(yaml_config_path=app_config_path, one_off_call=one_off, debug=debug, dry=dry)
 
 
+def run_cleanup(app: Flask, target: str, older_than: str) -> None:
+    """Run a --cleanup target. Must be called inside an app context.
+
+    Args:
+        app (Flask): the Flask application
+        target (str): one of imap-sent, db-raw, db-logs, db-all
+        older_than (str): duration string, e.g. '90days'
+    """
+    if target == "imap-sent":
+        cleanup_sent_emails(app, older_than)
+        return
+    dry = bool(app.config.get("DRY", False))
+    if target in ("db-raw", "db-all"):
+        purge_raw(older_than, dry)
+    if target in ("db-logs", "db-all"):
+        purge_logs(older_than, dry)
+    if not dry:
+        vacuum_db()
+
+
 def run_one_off_commands(app: Flask, args: argparse.Namespace) -> None:  # noqa: PLR0911, C901
     """
     Run one-off commands like DB migrations or admin user creation.
@@ -333,7 +354,7 @@ def run_one_off_commands(app: Flask, args: argparse.Namespace) -> None:  # noqa:
             return
 
         with app.app_context():
-            cleanup_sent_emails(app, args.older_than)
+            run_cleanup(app, args.cleanup, args.older_than)
         return
 
 
@@ -373,9 +394,13 @@ def main() -> None:
     # Cleanup commands
     parser.add_argument(
         "--cleanup",
-        choices=["imap-sent"],
+        choices=["imap-sent", "db-raw", "db-logs", "db-all"],
         metavar="TARGET",
-        help="Cleanup target (e.g. 'imap-sent'). Use with --older-than.",
+        help=(
+            "Cleanup target: 'imap-sent' (delete old sent mails on IMAP), 'db-raw' (drop raw "
+            "message bodies from old DB entries), 'db-logs' (delete old logs), 'db-all' "
+            "(db-raw + db-logs). DB targets VACUUM afterwards. Use with --older-than."
+        ),
     )
     parser.add_argument(
         "--older-than",

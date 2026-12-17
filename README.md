@@ -120,6 +120,26 @@ castmail2list-cli --config config.yaml --cleanup imap-sent --older-than 7days
 
 Supported duration formats (case-insensitive): `1hour` / `24hours`, `1day` / `7days`, `1month` / `3months`. The `--dry` flag logs what would be deleted without making any changes.
 
+### Clean up the database
+
+The database grows because every message is stored with its full raw content, and event logs are never pruned. Use `--cleanup` with one of these targets and `--older-than`:
+
+- `db-raw`: sets the raw content of old incoming and outgoing emails to empty. Subject, sender, recipients and status stay, so history and duplicate detection keep working.
+- `db-logs`: deletes old log entries.
+- `db-all`: both of the above.
+
+Afterwards, SQLite databases are compacted with `VACUUM`.
+
+```sh
+# Preview what would be changed
+castmail2list-cli --config config.yaml --cleanup db-all --older-than 90days --dry
+
+# Do it, e.g. from a cron job or systemd timer
+castmail2list-cli --config config.yaml --cleanup db-all --older-than 90days
+```
+
+Removing raw content is irreversible, so back up the database and run with `--dry` first. `VACUUM` needs free disk space of roughly the database size and locks the database while it runs, so run it off-peak or while the service is idle.
+
 ## Documentation
 
 - [Mailing list modes and headers](doc/modes_and_headers.md) — how broadcast and group modes differ

@@ -87,7 +87,11 @@
     <tr>
         <th>{{ _('Raw') }}</th>
         <td>
+            {%- if message.raw %}
             <pre>{{ message.raw }}</pre>
+            {%- else %}
+            <em>{{ _('Raw content removed by cleanup') }}</em>
+            {%- endif %}
         </td>
     </tr>
 </table>
