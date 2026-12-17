@@ -1,5 +1,37 @@
 # Changelog
 
+## [0.12.0](https://github.com/mxmehl/castmail2list/compare/v0.11.0...v0.12.0) (2026-12-17)
+
+
+### 🚀 New Features
+
+* add command to clean old logs and raw in/out messages ([#291](https://github.com/mxmehl/castmail2list/issues/291)) ([2c0c791](https://github.com/mxmehl/castmail2list/commit/2c0c791991142df06c7f647d8c89b8ea41e9f753))
+
+
+### 🔥 Bug Fixes
+
+* **deps:** update dependency flufl-bounce to v6 ([#246](https://github.com/mxmehl/castmail2list/issues/246)) ([d3c0bec](https://github.com/mxmehl/castmail2list/commit/d3c0becfdea6216e953e456f05daf1ea2f0956a4))
+* **deps:** update dependency gunicorn to v27 ([#269](https://github.com/mxmehl/castmail2list/issues/269)) ([b5a9594](https://github.com/mxmehl/castmail2list/commit/b5a9594c1dff8f3c53d12c599180abcf2c8f4c2c))
+
+
+### ⚙️ Chores
+
+* **deps:** lock file maintenance ([#277](https://github.com/mxmehl/castmail2list/issues/277)) ([4bba539](https://github.com/mxmehl/castmail2list/commit/4bba539ec91ac14377c13beaeea834ffa6f514c2))
+* **deps:** lock file maintenance ([#282](https://github.com/mxmehl/castmail2list/issues/282)) ([fe246c6](https://github.com/mxmehl/castmail2list/commit/fe246c6b0c86feb85bd73ff17102846faf9387f4))
+* **deps:** lock file maintenance ([#286](https://github.com/mxmehl/castmail2list/issues/286)) ([77c06e4](https://github.com/mxmehl/castmail2list/commit/77c06e4df933026591cb2d74a40098d92e7575ed))
+* **deps:** update astral-sh/setup-uv action to v10.4.0 ([#278](https://github.com/mxmehl/castmail2list/issues/278)) ([8e4e7ac](https://github.com/mxmehl/castmail2list/commit/8e4e7acbf08f9d42e66a826bc4bc35672632f494))
+* **deps:** update astral-sh/setup-uv action to v10.4.2 ([#285](https://github.com/mxmehl/castmail2list/issues/285)) ([ff35190](https://github.com/mxmehl/castmail2list/commit/ff3519020780f3ce4e86e5c97e7c70e478041f45))
+* **deps:** update github actions group ([#275](https://github.com/mxmehl/castmail2list/issues/275)) ([ed5b0e7](https://github.com/mxmehl/castmail2list/commit/ed5b0e7e68178e7d2441416d77fee5e43bcb99b6))
+* **deps:** update github actions group ([#284](https://github.com/mxmehl/castmail2list/issues/284)) ([d08a10f](https://github.com/mxmehl/castmail2list/commit/d08a10fe8f6cf0380d03b35d7e4b654df22bfa20))
+* **deps:** update googleapis/release-please-action action to v5.0.1 ([#288](https://github.com/mxmehl/castmail2list/issues/288)) ([0bde03e](https://github.com/mxmehl/castmail2list/commit/0bde03e5ca8d2c07689903356f40c9d3f24c3bab))
+* **deps:** update googleapis/release-please-action action to v5.0.2 ([#289](https://github.com/mxmehl/castmail2list/issues/289)) ([8d9f375](https://github.com/mxmehl/castmail2list/commit/8d9f375e028392d0f98af1df8917bea4e34f404d))
+* **deps:** update jdx/mise-action action to v5.3.0 ([#279](https://github.com/mxmehl/castmail2list/issues/279)) ([9d04340](https://github.com/mxmehl/castmail2list/commit/9d04340c85294fc3ac7c7c8b8f76adf750c99dd3))
+* **deps:** update jdx/mise-action action to v5.4.0 ([#283](https://github.com/mxmehl/castmail2list/issues/283)) ([6afd1cb](https://github.com/mxmehl/castmail2list/commit/6afd1cb343f0efda1e76378bf925c11c069500f0))
+* **deps:** update jdx/mise-action action to v5.6.0 ([#287](https://github.com/mxmehl/castmail2list/issues/287)) ([42229a7](https://github.com/mxmehl/castmail2list/commit/42229a76ff5b056c17dd36c3568a012ee908e057))
+* **deps:** update jdx/mise-action action to v5.6.1 ([#290](https://github.com/mxmehl/castmail2list/issues/290)) ([13300a6](https://github.com/mxmehl/castmail2list/commit/13300a6b2f78731a496ed187e8e6e9497d88d3fd))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.1 ([#280](https://github.com/mxmehl/castmail2list/issues/280)) ([dc824ca](https://github.com/mxmehl/castmail2list/commit/dc824ca9b6a52c424f0c22f0456a49b5cae08064))
+* **deps:** update zizmorcore/zizmor-action action to v0.9.2 ([#281](https://github.com/mxmehl/castmail2list/issues/281)) ([7c01db4](https://github.com/mxmehl/castmail2list/commit/7c01db420b75efdd728fba577347cd158f0bb2e1))
+
 ## [0.11.0](https://github.com/mxmehl/castmail2list/compare/v0.10.5...v0.11.0) (2026-11-20)
 
 
