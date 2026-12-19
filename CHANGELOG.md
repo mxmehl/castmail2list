@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.1](https://github.com/mxmehl/castmail2list/compare/v0.12.0...v0.12.1) (2026-12-19)
+
+
+### ⚙️ Chores
+
+* **deps:** update googleapis/release-please-action action to v5.0.3 ([#292](https://github.com/mxmehl/castmail2list/issues/292)) ([dc8983b](https://github.com/mxmehl/castmail2list/commit/dc8983b0ef189696c47139357f23d1caf1627278))
+* **deps:** update jdx/mise-action action to v5.6.2 ([#294](https://github.com/mxmehl/castmail2list/issues/294)) ([ba96d9d](https://github.com/mxmehl/castmail2list/commit/ba96d9de5db6caed86ea64f406e767af072eb24d))
+
 ## [0.12.0](https://github.com/mxmehl/castmail2list/compare/v0.11.0...v0.12.0) (2026-12-17)
 
 
